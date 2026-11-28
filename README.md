@@ -42,3 +42,8 @@ made on your own machine from your own copy.
 The port was written with coding assistants under human direction, and every
 change was built and run before it was kept. Said plainly, and early, because
 some people would rather not use software made this way.
+
+AI was also used for one piece of artwork: the Custom Soundtracks logo on the
+radio wheel (`games/lcs/custom_logo.png` in the combined repo) was generated
+with Google Gemini, then cut out and resized for the wheel. Replace that file
+beside the game to use a different logo.
