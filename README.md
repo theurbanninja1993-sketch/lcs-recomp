@@ -37,12 +37,6 @@ Interactive. This project is not affiliated with or endorsed by them. It
 distributes no game code and no game data; everything derived from the game is
 made on your own machine from your own copy.
 
-## Built with AI
-
-The port was written with coding assistants under human direction, and every
-change was built and run before it was kept. Said plainly, and early, because
-some people would rather not use software made this way.
-
 # GTA: Vice City Stories — PlayStation 2 recompilation
 
 A source-only port of **Grand Theft Auto: Vice City Stories and Liberty City Stories** (SLUS_215.90) and (SLUS_214.23) to PC, built on [PS2Recomp](https://github.com/ran-j/PS2Recomp) by ran-j.
