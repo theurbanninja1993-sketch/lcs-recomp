@@ -10,25 +10,30 @@ of the disc.
 
 ## Using a release
 
-With [RecompLauncher](https://recomplauncher.com/), add the unzipped folder as a
-game: it asks for your disc image, runs the setup step ("Building the game from
-your disc") and then Play starts it.
+1. Unzip the whole download into a folder of its own.
+2. Open **Liberty City Stories** (Windows: `Liberty City Stories.exe`).
+3. Choose your disc image, then **Build**. It usually takes 5 to 20 minutes.
+4. Choose **Play**.
 
-By hand, that same step is:
+[RecompLauncher](https://recomplauncher.com/) and
+[The Stories Collection launcher](https://github.com/theurbanninja1993-sketch/thestoriescollection-launcher)
+do the same for you.
+
+On Windows the first build fetches its compiler, CMake and Ninja (about 200 MB)
+into `toolchains/`; on Linux it uses the system `cmake`, `ninja` and C++ compiler,
+and the setup window can install what is missing.
+
+Without a window, the same steps are:
 
 ```sh
 ./ps2x_build --prepare --game "/path/to/your/disc.iso" --id lcs
-./src/build/ps2xRuntime/ps2EntryRunner "/path/to/your/disc/SLUS_214.23"
+./ps2x_build --play -- "$PWD/src/build/disc/SLUS_214.23"
 ```
-
-On Windows the first build fetches its compiler, CMake and Ninja (about 200 MB)
-into `toolchains/`; on Linux it uses the system `cmake`, `ninja` and C++ compiler.
 
 ## You need
 
-Your own USA copy of *Liberty City Stories* (SLUS-214.23). A `.chd` is not read
-directly: convert it first with `chdman extractdvd -i game.chd -o game.iso`.
-The ISO is only needed during the build.
+Your own USA copy of *Liberty City Stories* (SLUS-214.23), as a disc image: `.iso`,
+`.bin`, `.cue` or `.chd`. The image is only needed while building.
 
 ## Legal
 
