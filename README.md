@@ -19,9 +19,9 @@ of the disc.
 [The Stories Collection launcher](https://github.com/theurbanninja1993-sketch/thestoriescollection-launcher)
 do the same for you.
 
-On Windows the first build fetches its compiler, CMake and Ninja (about 200 MB)
-into `toolchains/`; on Linux it uses the system `cmake`, `ninja` and C++ compiler,
-and the setup window can install what is missing.
+The first build fetches its own compiler, CMake and Ninja (about 200 MB on Windows,
+120 MB on Linux) into `toolchains/`. Nothing is installed on your system, on Bazzite
+and SteamOS too. On Linux, unzip the download inside your home folder.
 
 Without a window, the same steps are:
 
